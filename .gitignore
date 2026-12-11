@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.next/
+out/
+build/
+.vercel/
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+.gradle/
+local.properties
